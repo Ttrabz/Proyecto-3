@@ -1,0 +1,29 @@
+<h2>Listado de Productos</h2>
+
+{{#if products.length}}
+    <div class="product-grid">
+        {{#each products}}
+            <div class="card">
+                <h3>{{this.title}}</h3>
+                <p><strong>Categoría:</strong> {{this.category}}</p>
+                <p><strong>Descripción:</strong> {{this.description}}</p>
+                <p class="price">Precio: S/ {{this.price}}</p>
+                <p><strong>Stock:</strong> {{this.stock}}</p>
+                <p><strong>Estado:</strong> {{#if this.status}}Disponible{{else}}No disponible{{/if}}</p>
+                <a class="btn" href="/products/{{this._id}}">Ver detalle</a>
+            </div>
+        {{/each}}
+    </div>
+    <div class="pagination">
+        {{#if hasPrevPage}}
+        <a href="{{prevLink}}">Anterior</a>
+        {{/if}}
+        {{#if hasNextPage}}
+        <a href="{{nextLink}}">Siguiente</a>
+        {{/if}}
+    </div>
+{{else}}
+    <div class="card">
+        <p>No hay productos disponibles.</p>
+    </div>
+{{/if}}

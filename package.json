@@ -1,0 +1,17 @@
+{
+    "name": "proyecto",
+    "version": "1.0.0",
+    "main": "app.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "dependencies": {
+        "dotenv": "^17.4.1",
+        "express": "^5.2.1",
+        "express-handlebars": "^8.0.3",
+        "mongodb": "^7.1.1",
+        "mongoose": "^9.4.1",
+        "socket.io": "^4.8.3"
+    }
+}

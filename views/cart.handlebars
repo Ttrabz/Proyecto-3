@@ -1,0 +1,23 @@
+<h2>Detalle del Carrito</h2>
+
+<div class="card">
+    <p><strong>ID del carrito:</strong> {{cart._id}}</p>
+</div>
+
+{{#if cart.products.length}}
+    {{#each cart.products}}
+        <div class="card">
+            <h3>{{this.product.title}}</h3>
+            <p><strong>Descripción:</strong> {{this.product.description}}</p>
+            <p><strong>Categoría:</strong> {{this.product.category}}</p>
+            <p><strong>Precio:</strong> S/ {{this.product.price}}</p>
+            <p><strong>Cantidad:</strong> {{this.quantity}}</p>
+        </div>
+    {{/each}}
+{{else}}
+    <div class="card">
+        <p>Este carrito no tiene productos.</p>
+    </div>
+{{/if}}
+
+<a class="btn btn-secondary" href="/products">Volver a productos</a>

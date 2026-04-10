@@ -1,0 +1,17 @@
+<div class="card">
+    <h2>{{product.title}}</h2>
+
+    <p><strong>ID:</strong> {{product._id}}</p>
+    <p><strong>Descripción:</strong> {{product.description}}</p>
+    <p><strong>Código:</strong> {{product.code}}</p>
+    <p><strong>Precio:</strong> S/ {{product.price}}</p>
+    <p><strong>Stock:</strong> {{product.stock}}</p>
+    <p><strong>Categoría:</strong> {{product.category}}</p>
+    <p><strong>Estado:</strong> {{#if product.status}}Disponible{{else}}No disponible{{/if}}</p>
+
+    <form action="/api/carts/69d974623aef536efd681c04/product/{{product._id}}" method="POST">
+        <button class="btn" type="submit">Agregar al carrito</button>
+    </form>
+
+    <a class="btn btn-secondary" href="/products">Volver a productos</a>
+</div>
